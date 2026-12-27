@@ -14,6 +14,6 @@ jobs:
       with:
         persist-credentials: false
     - name: Checking spelling
-      uses: rojopolis/spellcheck-github-actions@78be9dbb78217f6319c989414ffa21aae05abf37 # 1.0.1
+      uses: rojopolis/spellcheck-github-actions@e168b6cb3ffd277524f28dbcfec201ebe2095577 # 1.0.2
 
 
